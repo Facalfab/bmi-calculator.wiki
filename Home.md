@@ -59,7 +59,7 @@ npm run dev
 ```
 
 ## Postman Collection
-In der Seite [Fehlerbehandlung]() findest du:
+In der Seite [Fehlerbehandlung](https://github.com/Facalfab/bmi-calculator/wiki/Fehlerübersicht) findest du:
 
 * Alle getesteten Fehlerfälle
 * Screenshots aus Postman
